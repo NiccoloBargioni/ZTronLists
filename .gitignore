@@ -60,3 +60,17 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# ZTronLists
+.DS_Store
+xcuserdata/
+/.build
+/.build-*
+/Demo/.build
+/Demo/DerivedData
+DerivedData/
+.swiftpm/
+*.xcscmblueprint
+/docs/parity/captures/
+/docs/parity/dumps/
+/docs/parity/tours/
